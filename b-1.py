@@ -1,5 +1,20 @@
+def main():
+    """
+    九九を列と行に分けて考える
+    """
+    # 行の繰り返し
+    for i in range(1, 10):
+        # 列の繰り返し
+        for j in range(1, 10):
+            # 行と列の掛け算
+            product = i * j
+            # print()関数の
+            print(f"{product} ", end="")
 
-for i in range(1, 10):
-    for n in range(1, 10):
-        print(i*n, end=" ")
-print()
+        print("\n", end="")
+
+
+if __name__ == "__main__":
+    main()
+
+
